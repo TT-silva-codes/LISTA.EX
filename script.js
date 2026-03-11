@@ -1,26 +1,26 @@
-// console.log("Hello world")
+console.log("Hello world")
 
-// let nome = "Otto";
-// console.log(nome);
+let nome = "Otto";
+console.log(nome);
 
-// const pi = 3.14;
-// console.log(pi);
+const pi = 3.14;
+console.log(pi);
 
-// let n1 = 1;
-// let n2 = 2;
+let n1 = 1;
+let n2 = 2;
 
-// console.log(n1 + n2)
+console.log(n1 + n2)
 
-// function saudacao() {
-//     console.log("Olá, meu nome é " + nome);
-// };
+function saudacao() {
+    console.log("Olá, meu nome é " + nome);
+};
 
-// function somar(x, y) {
-//         console.log(x + y)
-// } 
+function somar(x, y) {
+        console.log(x + y)
+} 
 
-// somar(4, 5);
-// saudacao();
+somar(4, 5);
+saudacao();
 
 
 function somarNumeros() {
